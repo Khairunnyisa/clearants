@@ -1,106 +1,62 @@
-import { motion } from "framer-motion";
-import { Link } from "react-router-dom";
+import React from "react";
 
-export default function HeaderSection() {
+
+const Hero = () => {
   return (
-    <section className="relative w-full min-h-screen flex items-center justify-center overflow-hidden font-['Plus_Jakarta_Sans'] bg-gradient-to-b from-black via-[#111111] to-[#1a1a1a] text-white">
+    <section className="w-full flex justify-center items-center bg-[#0B111C] text-white px-6 md:px-10 lg:px-16 py-20 relative overflow-hidden">
+      {/* Gradient background overlay */}
+      <div className="absolute inset-0 bg-gradient-to-r from-[#0B111C] to-[#1C0F17] opacity-90"></div>
 
-      {/* Background map */}
-      <img
-        src="src/assets/map-hero.svg"
-        alt="Background Map"
-        className="absolute inset-0 w-full h-full object-cover opacity-30 z-0"
-      />
+      <div className="relative z-10 w-full max-w-7xl flex flex-col md:flex-row items-center justify-between">
+        {/* Left Content */}
+        <div className="md:w-1/2 space-y-6 text-center md:text-left">
+          <h1 className="text-3xl md:text-5xl font-semibold leading-snug">
+            Revolutionizing{" "}
+            <span className="text-[#E63946]">DevSecOps</span>
+            <br />
+            with <span className="text-[#F1FAEE]">Simplicity</span> and{" "}
+            <span className="text-[#F1FAEE]">Agility</span>
+          </h1>
 
-      {/* Left figure */}
-      <div className="absolute left-0 bottom-0 w-[38%] max-w-[480px] hidden md:block z-20">
-        <img
-          src="src/assets/header-left.png"
-          alt="Cultural Person"
-          className="w-full h-auto object-contain"
-        />
-      </div>
+          <p className="text-[#A8B2C1] text-base md:text-lg leading-relaxed">
+            Clearants is a comprehensive platform that combines security testing
+            and DevSecOps tools into one dashboard. Its modular features help
+            companies across various industries safeguard their business from
+            the development stage.
+          </p>
 
-      {/* Right figure */}
-      <div className="absolute right-0 bottom-0 w-[38%] max-w-[480px] hidden md:block z-20">
-        <img
-          src="src/assets/header-right.png"
-          alt="Smiling Child Reading"
-          className="w-full h-auto object-contain"
-        />
-      </div>
-
-      {/* Content */}
-      <div className="relative z-30 flex flex-col items-center text-center max-w-3xl px-6">
-        <motion.p
-          initial={{ opacity: 0, y: 10 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-          className="text-sm md:text-base font-jakarta bg-white/10 border border-white/20 px-5 py-1.5 rounded-full mb-5"
-        >
-          Be The Change, Action Today
-        </motion.p>
-
-        {/* Header title (3 lines) */}
-        <motion.div
-          initial={{ opacity: 0, y: 15 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7 }}
-          className="text-3xl md:text-6xl font-bold leading-snug"
-        >
-          <div>
-            <span className="text-[#b5ff48] font-jakarta"># </span>
-            <span className="font-jakarta">Dari </span>
-            <span className="text-[#A4D214] font-jakarta">Sabang</span>
-          </div>
-          <div className="font-jakarta">
-            Sampai{" "}
-            <span className="text-[#FBC02D] font-jakarta">Merauke</span>
-          </div>
-          <div className="font-jakarta">
-            Kita <span className="text-[#b5ff48] font-jakarta">Lestarikan</span>
-          </div>
-        </motion.div>
-
-        <p className="text-gray-300 text-sm md:text-base mt-5 font-jakarta">
-          Bersama kita wujudkan harapan, untuk generasi yang lebih cemerlang
-        </p>
-
-        {/* Buttons */}
-        <div className="flex flex-col sm:flex-row gap-4 mt-8">
-          {/* Ganti tombol biasa jadi Link */}
-          <Link
-            to="/komunitas"
-            className="flex items-center gap-2 px-6 py-3 bg-[#C6FF4D] font-jakarta text-black font-semibold rounded-full hover:bg-[#b5ff48] transition"
-          >
-            <img
-              src="src/assets/icons/community.svg"
-              alt="Join Icon"
-              className="w-5 h-5"
-            />
-            Join Komunitas
-          </Link>
-
-          <button className="flex items-center font-jakarta gap-2 px-6 py-3 border border-white/40 text-white font-semibold rounded-full hover:bg-white/10 transition">
-            <img
-              src="src/assets/icons/location.svg"
-              alt="Map Icon"
-              className="w-5 h-5"
-            />
-            Jelajahi Peta
+          <button className="bg-[#E63946] text-white font-medium px-6 py-3 rounded-lg shadow-[0_0_15px_#E63946] hover:shadow-[0_0_25px_#E63946] transition">
+            Live Demo
           </button>
-        </div>
-      </div>
 
-      {/* Batik pattern bottom border */}
-      <div
-        className="absolute bottom-0 left-0 w-full h-10 md:h-14 z-30"
-        style={{
-          backgroundImage: "url('src/assets/batik-header.png')",
-          backgroundSize: "cover",
-          backgroundRepeat: "no-repeat",
-        }}
-      ></div>
+          {/* Stats */}
+          <div className="flex justify-center md:justify-start items-center gap-8 pt-6">
+            <div>
+              <p className="text-3xl font-semibold text-white">100+</p>
+              <p className="text-sm text-[#E63946] mt-1">Users</p>
+            </div>
+            <div>
+              <p className="text-3xl font-semibold text-white">4y</p>
+              <p className="text-sm text-[#E63946] mt-1">Experience</p>
+            </div>
+            <div>
+              <p className="text-3xl font-semibold text-white">1000+</p>
+              <p className="text-sm text-[#E63946] mt-1">Projects</p>
+            </div>
+          </div>
+        </div>
+
+        {/* Right Image
+        <div className="md:w-1/2 flex justify-center md:justify-end mt-10 md:mt-0">
+          <img
+            src={logoHero}
+            alt="Hero Logo"
+            className="w-64 md:w-80 lg:w-96 drop-shadow-[0_0_40px_rgba(230,57,70,0.5)]"
+          />
+        </div> */}
+      </div>
     </section>
   );
-}
+};
+
+export default Hero;

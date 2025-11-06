@@ -1,11 +1,12 @@
-import HeaderSection from "./components/hero";
+import HeroSection from "./components/hero";
+
 
 
 
 export function MainLanding() {
     return (
         <>
-       <HeaderSection/>
+       <HeroSection/>
         
         </>
     )
